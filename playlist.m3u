@@ -1,5 +1,22 @@
 #EXTM3U
 
+# --- INTERNATIONAL NEWS ---
+
+#EXTINF:-1 tvg-name="TRT World" group-title="News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="DW English" group-title="News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-name="Al Jazeera English" group-title="News",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 tvg-name="France 24 English" group-title="News",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-name="CGTN" group-title="News",CGTN
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+
 #EXTINF:-1 tvg-name="MBC" group-title="Arabic",MBC
 https://shahid.mbc.net/en/livestream
 
