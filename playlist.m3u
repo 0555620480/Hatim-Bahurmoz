@@ -8,28 +8,50 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="DW English" group-title="News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-name="Al Jazeera English" group-title="News",Al Jazeera English
-https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 
-#EXTINF:-1 tvg-name="France 24 English" group-title="News",France 24 English
+#EXTM3U
+
+# =====================================
+# HATIM IPTV - WORLDWIDE
+# =====================================
+
+# =====================================
+# INTERNATIONAL NEWS
+# =====================================
+
+#EXTINF:-1 group-title="International News",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-name="CGTN" group-title="News",CGTN
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 group-title="International News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-name="MBC" group-title="Arabic",MBC
-https://shahid.mbc.net/en/livestream
+#EXTINF:-1 group-title="International News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
-https://iptv-org.github.io/iptv/countries/tr.m3u
+# =====================================
+# TURKEY
+# =====================================
 
-#EXTINF:-1 tvg-name="CNN" group-title="News",CNN
-https://edition.cnn.com/
+# =====================================
+# SAUDI ARABIA AND GULF
+# =====================================
 
-#EXTINF:-1 tvg-name="Thmanyah" group-title="Arabic",Thmanyah
-https://www.youtube.com/@thmanyah
+# =====================================
+# OTHER ARAB COUNTRIES
+# =====================================
 
-https://iptv-org.github.io/iptv/countries/sa.m3u
+# =====================================
+# UNITED KINGDOM
+# =====================================
 
-https://iptv-org.github.io/iptv/countries/uk.m3u
+# =====================================
+# UNITED STATES
+# =====================================
 
-https://iptv-org.github.io/iptv/countries/us.m3u
+# =====================================
+# FRANCE
+# =====================================
+
+# =====================================
+# SPORTS
+# =====================================
