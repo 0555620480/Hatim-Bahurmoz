@@ -9,16 +9,6 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
 
-#EXTM3U
-
-# =====================================
-# HATIM IPTV - WORLDWIDE
-# =====================================
-
-# =====================================
-# INTERNATIONAL NEWS
-# =====================================
-
 #EXTINF:-1 group-title="International News",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 
@@ -28,30 +18,3 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 group-title="International News",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
-# =====================================
-# TURKEY
-# =====================================
-
-# =====================================
-# SAUDI ARABIA AND GULF
-# =====================================
-
-# =====================================
-# OTHER ARAB COUNTRIES
-# =====================================
-
-# =====================================
-# UNITED KINGDOM
-# =====================================
-
-# =====================================
-# UNITED STATES
-# =====================================
-
-# =====================================
-# FRANCE
-# =====================================
-
-# =====================================
-# SPORTS
-# =====================================
