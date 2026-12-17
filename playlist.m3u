@@ -1,8 +1,1 @@
 #EXTM3U
-#EXTINF:-1 group-title="USA News",ABC News Live
-
-https://lnc-abc-news.tubi.video/index.m3u8
-
-#EXTINF:-1 group-title="USA News",CBS News 24/7
-
-https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
