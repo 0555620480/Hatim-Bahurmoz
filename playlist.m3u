@@ -1,3 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="NASA TV" group-title="USA",NASA TV
-https://ntv1.akamaized.net/hls/live/2018068/NASA-NTV/master.m3u8
+
+#EXTINF:-1 tvg-name="MBC" group-title="Arabic",MBC
+https://shahid.mbc.net/en/livestream
+
+#EXTINF:-1 tvg-name="CNN" group-title="News",CNN
+https://edition.cnn.com/
+
+#EXTINF:-1 tvg-name="Thmanyah" group-title="Arabic",Thmanyah
+https://www.youtube.com/@thmanyah
