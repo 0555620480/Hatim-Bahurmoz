@@ -1,1 +1,3 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="NASA TV" group-title="USA",NASA TV
+https://ntv1.akamaized.net/hls/live/2018068/NASA-NTV/master.m3u8
